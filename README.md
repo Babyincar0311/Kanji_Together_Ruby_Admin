@@ -25,3 +25,4 @@ Things you may want to cover:
 # Kanji_Together_Ruby
 # Kanji_Together_Ruby
 # Kanji_Together_Ruby
+# Kanji_Together_Ruby
